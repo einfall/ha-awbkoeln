@@ -2,6 +2,16 @@
 
 Abfuhrtermine der AWB Köln mit Kalender, Countdown und eigener Dashboard-Karte. Die inoffizielle Integration unterstützt mehrere Adressen und Hausnummernzusätze.
 
+## Vorschau
+
+### Dashboard-Karte
+
+![Farbige Tonnen, Countdown, Monatskalender und kommende Verschiebungen](docs/images/dashboard.png)
+
+### Geräteansicht in Home Assistant
+
+![Abfuhrkalender und fünf Sensoren mit farbigen Symbolen](docs/images/sensoren.png)
+
 ## Installation über HACS
 
 [Repository in HACS öffnen](https://my.home-assistant.io/redirect/hacs_repository/?owner=einfall&repository=ha-awbkoeln&category=integration)

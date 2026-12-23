@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "AWB Köln",
-        "description": "One address per line, e.g. Musterstraße 12a. {line}",
+        "description": "Enter the street, house number and optional suffix. Use one line per address. {line}",
         "data": {
           "addresses": "Street and house number"
         }

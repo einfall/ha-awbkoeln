@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "AWB Köln",
-        "description": "Eine Adresse pro Zeile, z. B. Musterstraße 12a. {line}",
+        "description": "Straße und Hausnummer mit optionalem Zusatz eingeben. Pro Adresse eine Zeile verwenden. {line}",
         "data": {
           "addresses": "Straße und Hausnummer"
         }
