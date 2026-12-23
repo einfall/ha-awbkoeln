@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AWB Köln",
+        "description": "One address per line, e.g. Musterstraße 12a. {line}",
+        "data": {
+          "addresses": "Street and house number"
+        }
+      },
+      "choose": {
+        "title": "Select address",
+        "data": {
+          "choice": "Match"
+        }
+      }
+    },
+    "error": {
+      "invalid": "Check street and house number.",
+      "cannot_connect": "AWB request failed.",
+      "duplicate": "Remove addresses already configured."
+    }
+  }
+}

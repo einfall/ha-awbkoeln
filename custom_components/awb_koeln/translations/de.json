@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AWB Köln",
+        "description": "Eine Adresse pro Zeile, z. B. Musterstraße 12a. {line}",
+        "data": {
+          "addresses": "Straße und Hausnummer"
+        }
+      },
+      "choose": {
+        "title": "Adresse auswählen",
+        "data": {
+          "choice": "Treffer"
+        }
+      }
+    },
+    "error": {
+      "invalid": "Adresse nicht gefunden. Bitte Schreibweise und Hausnummer prüfen.",
+      "cannot_connect": "AWB-Abfrage fehlgeschlagen.",
+      "duplicate": "Mindestens eine Adresse ist bereits eingerichtet. Bitte diese Zeile entfernen."
+    }
+  }
+}
