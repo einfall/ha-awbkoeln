@@ -1,0 +1,24 @@
+name: AWB Köln Release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - custom_components/awb_koeln/manifest.json
+      - .github/workflows/release.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish new manifest version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          version=$(gh api "repos/$GH_REPO/contents/custom_components/awb_koeln/manifest.json?ref=$GITHUB_SHA" --jq .content | base64 -d | jq -er .version)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          if gh release view "$version" >/dev/null 2>&1; then exit 0; fi
+          gh release create "$version" --target "$GITHUB_SHA" --title "AWB Köln $version" --generate-notes
